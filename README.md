@@ -1,3 +1,5 @@
+![Egyptian Travel Planner, by Hosam Dyab](docs/banner.webp)
+
 # Egyptian Travel Planner (Logic-based Travel Planner) 
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -177,6 +179,17 @@ Use the "Hotel Management" tab to:
 - **Update Hotel Information**: Update hotel data such as names and prices (admin feature)
 
 ---
+
+## 🧭 How It Works
+
+```mermaid
+flowchart LR
+    U([Traveller]) --> G[Python interface]
+    G -->|preferences and budget| P[Prolog engine]
+    K[(Facts: cities, hotels, transport, activities)] --> P
+    R[Rules: budget and preferences] --> P
+    P -->|matching plans| G
+```
 
 ## 📊 Diagrams
 
